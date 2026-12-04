@@ -2,12 +2,12 @@
 name = "armature-mcp"
 version = "0.6.0"
 edition = "2024"
-# Inherits the workspace MSRV (1.94.1). This crate's own floor is 1.91 — the
+# Inherits the workspace MSRV (1.100). This crate's own floor is 1.91 — the
 # `register_mcp_tool!` macro expands to an `inventory::submit!` `static` whose
 # `McpToolEntry::new` must be `const fn`, needing `TypeId::of` in const context
 # (stable since Rust 1.91) — but the workspace floor is already higher, so no
 # per-crate override is needed.
-rust-version = "1.94.1"
+rust-version = "1.100"
 authors = ["Joseph Quinn <quinn.josephr@proton.me>"]
 license = "Apache-2.0"
 repository = "https://github.com/quinnjr/armature-mcp"
